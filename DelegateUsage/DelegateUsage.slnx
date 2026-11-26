@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../WhereImplementation/WhereImplementation.csproj" />
+  <Project Path="DelegateUsage.csproj" />
+</Solution>
