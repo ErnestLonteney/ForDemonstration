@@ -1,5 +1,7 @@
 ﻿namespace CoAndContrVariants
 {
+    delegate T Test<out T, in X>(X parametr);
+
     internal class Program 
     {
         static void GetInfo(Animal animal)
@@ -21,7 +23,7 @@
 
             GetInfo(cat);
             GetInfo(animal);
-            //  GetInfo(cat2);
+            GetInfo((Animal)cat2);
 
             Cat[] cats = [cat, (Cat)cat2, new Cat("Sapfir")];
 
